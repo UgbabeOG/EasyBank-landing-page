@@ -1,4 +1,17 @@
 {
-  "cSpell.words": ["rqst"],
-  "cSpell.ignoreWords": ["Pinterest"]
+  "cSpell.words": [
+    "rqst"
+  ],
+  "cSpell.ignoreWords": [
+    "Pinterest"
+  ],
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
